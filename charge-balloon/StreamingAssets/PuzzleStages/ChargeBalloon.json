@@ -1,0 +1,28 @@
+{
+    "<Items>k__BackingField": [
+        {
+            "<DisplayName>k__BackingField": "マイナス点電荷１",
+            "<ScenePath>k__BackingField": "Assets/ChargeBalloon/Scenes/Stages/ChargeBalloonStage_01.unity"
+        },
+        {
+            "<DisplayName>k__BackingField": "マイナス点電荷２",
+            "<ScenePath>k__BackingField": "Assets/ChargeBalloon/Scenes/Stages/ChargeBalloonStage_02.unity"
+        },
+        {
+            "<DisplayName>k__BackingField": "プラス点電荷１",
+            "<ScenePath>k__BackingField": "Assets/ChargeBalloon/Scenes/Stages/ChargeBalloonStage_03.unity"
+        },
+        {
+            "<DisplayName>k__BackingField": "ステージ4",
+            "<ScenePath>k__BackingField": "Assets/ChargeBalloon/Scenes/Stages/ChargeBalloonStage_06.unity"
+        },
+        {
+            "<DisplayName>k__BackingField": "ステージ5",
+            "<ScenePath>k__BackingField": "Assets/ChargeBalloon/Scenes/Stages/ChargeBalloonStage_04.unity"
+        },
+        {
+            "<DisplayName>k__BackingField": "ステージ6",
+            "<ScenePath>k__BackingField": "Assets/ChargeBalloon/Scenes/Stages/ChargeBalloonStage_05.unity"
+        }
+    ]
+}
